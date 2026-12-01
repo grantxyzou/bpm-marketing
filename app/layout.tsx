@@ -5,6 +5,7 @@ import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
 import { JsonLd } from '@/components/JsonLd';
 import { SITE } from '@/lib/site';
+import { Analytics } from '@vercel/analytics/next';
 
 const display = localFont({ src: './fonts/SpaceGrotesk.woff2', variable: '--font-sg', weight: '300 700', display: 'swap' });
 const sans = localFont({ src: './fonts/IBMPlexSans.woff2', variable: '--font-plex', weight: '100 700', display: 'swap' });
@@ -77,6 +78,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Header />
         <main id="main">{children}</main>
         <Footer />
+        <Analytics />
       </body>
     </html>
   );
