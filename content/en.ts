@@ -178,7 +178,12 @@ export const FAQ = [
   {
     id: 'devices',
     q: 'What does it run on?',
-    a: 'iPhone, from the App Store, Android, from Google Play, and any modern browser. It’s the same account everywhere.',
+    a: 'iPhone and Android, both in beta right now, and any modern browser. It’s the same account everywhere.',
+  },
+  {
+    id: 'android',
+    q: 'The Android link says I don’t have access.',
+    a: 'The Android beta is invite-only for now. Ask your organiser to add you, or use BPM in your browser in the meantime. Everything works there too.',
   },
   {
     id: 'language',
