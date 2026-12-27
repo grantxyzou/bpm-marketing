@@ -89,7 +89,7 @@ const SHELF = [
 
 const PLAYER = [
   { t: 'Ask for a restring', b: 'Pick the racket, then a string from what you stock, or bring their own.' },
-  { t: 'Choose with a map', b: 'Strings laid out by control and feel against durability, with ratings, gauge and a short guide to choosing.' },
+  { t: 'Choose with a map', b: 'Strings laid out by repulsion, control, sound or shock against durability, with the ones that suit your racket picked out and a short guide to choosing.' },
   { t: 'Pick the tension', b: 'Mains and crosses, with a heads-up if the pair is unusual.' },
   { t: 'Follow the job', b: 'Waiting for your racket, with the stringer, being strung, ready for you, picked up.' },
   { t: 'A nudge to restring', b: 'Eight weeks after a restring, a gentle reminder that it might be time again.' },
