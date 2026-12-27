@@ -23,6 +23,7 @@ const TOOLS = [
     b: 'Venue, capacity and deadline. Open and close sign-ups, skip a holiday week, and move to next week when you’re done.',
   },
   { t: 'Club link and access', b: 'One club link with its QR code and a poster to print. Let each person who asks in as a regular or a drop-in.' },
+  { t: 'Guests', b: 'Optional. Let members bring one or two guests. A guest takes a spot or waits like anyone else, and their share goes on the member’s bill.' },
   { t: 'Roster and waitlist', b: 'Everyone in order. Promote from the waitlist, or cover someone who couldn’t make it.' },
   {
     t: 'Costs and Send the bill',
