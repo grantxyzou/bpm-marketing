@@ -8,12 +8,12 @@ import { CallToAction } from '@/components/CallToAction';
 import { GetTheApp } from '@/components/GetTheApp';
 import { PromoVideo } from '@/components/PromoVideo';
 
-export const metadata: Metadata = pageMeta('/organisers', 'For organisers', 'Run your casual badminton club in BPM: invite links, sign-ups and waitlist, shuttle stock, splitting the court cost and sending the bill. Free to start.');
+export const metadata: Metadata = pageMeta('/organisers', 'For organisers', 'Run your casual badminton club in BPM: a club link, sign-ups and waitlist, shuttle stock, splitting the court cost and sending the bill. Free to start.');
 
 const STEPS = [
-  { t: 'Install and create an account', b: 'iPhone, Android or the browser. A PIN is enough to start.' },
+  { t: 'Install and create an account', b: 'iPhone, Android or the browser. Sign in with Apple, Google or a code sent to your email.' },
   { t: 'Name your club', b: 'You become its organiser. Your club’s roster and money are kept separate from every other club.' },
-  { t: 'Share an invite link', b: 'One-time links or codes, so only the people you invite can sign up.' },
+  { t: 'Share your club’s link', b: 'One link and a QR poster for everyone. People ask to join, and nobody gets in until you say yes.' },
   { t: 'Set the first session', b: 'Venue, time, how many spots and when sign-ups close. Then open it.' },
 ];
 
@@ -22,16 +22,17 @@ const TOOLS = [
     t: 'The next session',
     b: 'Venue, capacity and deadline. Open and close sign-ups, skip a holiday week, and move to next week when you’re done.',
   },
-  { t: 'Invites and access', b: 'One-time invite links, an invite list, and requests from people asking to join.' },
+  { t: 'Club link and access', b: 'One club link with its QR code and a poster to print. Let each person who asks in as a regular or a drop-in.' },
+  { t: 'Guests', b: 'Optional. Let members bring one or two guests. A guest takes a spot or waits like anyone else, and their share goes on the member’s bill.' },
   { t: 'Roster and waitlist', b: 'Everyone in order. Promote from the waitlist, or cover someone who couldn’t make it.' },
   {
     t: 'Costs and Send the bill',
     b: 'Court and shuttle costs split across whoever played. Send the bill and everyone sees their share. Settling is blocked while sign-ups are still open, so the numbers can’t shift under you.',
   },
-  { t: 'Payments and ledger', b: 'Who owes what, who has paid, past receipts and an append-only ledger. Give credit or make gift codes.' },
+  { t: 'Payments and ledger', b: 'Who owes what, who has paid, past receipts and an append-only ledger. Give credit or make credit codes.' },
   { t: 'Shuttle stock', b: 'Log what you buy and what each session uses, and see how long the stock will last.' },
   { t: 'Late-cancel policy', b: 'Optional. Set a window, and late cancels are flagged for you. Nothing is charged automatically.' },
-  { t: 'Announcements', b: 'Write the week’s note, and tidy it up with AI if you like. You always see it before players do.' },
+  { t: 'Announcements', b: 'Write the week’s note. It shows on Home with the cost per person beside it.' },
   { t: 'Stringing bench', b: 'If someone in your club strings, run a queue with intake, prices and a string shelf. More on the stringers page.' },
 ];
 

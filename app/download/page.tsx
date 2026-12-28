@@ -62,13 +62,13 @@ export default function DownloadPage() {
           <div className="border-t border-divider pt-5">
             <h3 className="text-lg font-semibold">If someone invited you</h3>
             <p className="mt-1.5 text-[15px] text-text-2">
-              Open their invite link or enter the code, pick a PIN, and you’re on the roster for the next session.
+              Scan the club’s QR code or open its link, sign in and ask to join. Once an organiser lets you in, you can sign up for the next session.
             </p>
           </div>
           <div className="border-t border-divider pt-5">
             <h3 className="text-lg font-semibold">If you run the session</h3>
             <p className="mt-1.5 text-[15px] text-text-2">
-              Create an account, name your club and share an invite link. You’re the organiser from there.
+              Create an account, name your club and share its link. You’re the organiser from there.
             </p>
           </div>
         </div>
